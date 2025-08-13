@@ -1,0 +1,2 @@
+1;QWE123;29999999;1990;hoNda;XR;enduro;Nafta;50000;GRAN MOTO;ROJO;False;no;700
+2;TSA220;10000;2002;hoNda;Wave;scooter;Nafta;160000;Motorasa;Blanco;False;no;110

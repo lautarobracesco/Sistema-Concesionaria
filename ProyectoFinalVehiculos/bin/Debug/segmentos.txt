@@ -1,0 +1,8 @@
+1;sedan
+2;coupe
+3;suv
+4;pickup
+5;enduro
+6;rutera
+7;scooter
+8;camion

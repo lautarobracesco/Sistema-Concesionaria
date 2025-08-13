@@ -1,0 +1,1 @@
+1;LSD420;29999;2010;forD;GranTruck;Camion;Diesel;200000;Gran empuje;Negro;True;si;True;299,29;100000

@@ -1,0 +1,112 @@
+C:\Users\Lautaro\source\repos\ProyectoFinal\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.exe
+C:\Users\Lautaro\source\repos\ProyectoFinal\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.deps.json
+C:\Users\Lautaro\source\repos\ProyectoFinal\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.runtimeconfig.json
+C:\Users\Lautaro\source\repos\ProyectoFinal\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.dll
+C:\Users\Lautaro\source\repos\ProyectoFinal\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.pdb
+C:\Users\Lautaro\source\repos\ProyectoFinal\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lautaro\source\repos\ProyectoFinal\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.AssemblyInfoInputs.cache
+C:\Users\Lautaro\source\repos\ProyectoFinal\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.AssemblyInfo.cs
+C:\Users\Lautaro\source\repos\ProyectoFinal\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.csproj.CoreCompileInputs.cache
+C:\Users\Lautaro\source\repos\ProyectoFinal\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.dll
+C:\Users\Lautaro\source\repos\ProyectoFinal\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\refint\ProyectoFinalVehiculos.dll
+C:\Users\Lautaro\source\repos\ProyectoFinal\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.pdb
+C:\Users\Lautaro\source\repos\ProyectoFinal\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.genruntimeconfig.cache
+C:\Users\Lautaro\source\repos\ProyectoFinal\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ref\ProyectoFinalVehiculos.dll
+C:\Users\lbracescodemassi\Documents\c#\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.exe
+C:\Users\lbracescodemassi\Documents\c#\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.deps.json
+C:\Users\lbracescodemassi\Documents\c#\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.runtimeconfig.json
+C:\Users\lbracescodemassi\Documents\c#\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.dll
+C:\Users\lbracescodemassi\Documents\c#\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.pdb
+C:\Users\lbracescodemassi\Documents\c#\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lbracescodemassi\Documents\c#\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.AssemblyInfoInputs.cache
+C:\Users\lbracescodemassi\Documents\c#\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.AssemblyInfo.cs
+C:\Users\lbracescodemassi\Documents\c#\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.csproj.CoreCompileInputs.cache
+C:\Users\lbracescodemassi\Documents\c#\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.dll
+C:\Users\lbracescodemassi\Documents\c#\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\refint\ProyectoFinalVehiculos.dll
+C:\Users\lbracescodemassi\Documents\c#\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.pdb
+C:\Users\lbracescodemassi\Documents\c#\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.genruntimeconfig.cache
+C:\Users\lbracescodemassi\Documents\c#\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ref\ProyectoFinalVehiculos.dll
+C:\Users\Usuario\Documents\ProyectosC#\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.exe
+C:\Users\Usuario\Documents\ProyectosC#\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.deps.json
+C:\Users\Usuario\Documents\ProyectosC#\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.runtimeconfig.json
+C:\Users\Usuario\Documents\ProyectosC#\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.dll
+C:\Users\Usuario\Documents\ProyectosC#\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.pdb
+C:\Users\Usuario\Documents\ProyectosC#\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Documents\ProyectosC#\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.AssemblyInfoInputs.cache
+C:\Users\Usuario\Documents\ProyectosC#\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.AssemblyInfo.cs
+C:\Users\Usuario\Documents\ProyectosC#\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Documents\ProyectosC#\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.dll
+C:\Users\Usuario\Documents\ProyectosC#\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\refint\ProyectoFinalVehiculos.dll
+C:\Users\Usuario\Documents\ProyectosC#\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.pdb
+C:\Users\Usuario\Documents\ProyectosC#\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.genruntimeconfig.cache
+C:\Users\Usuario\Documents\ProyectosC#\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ref\ProyectoFinalVehiculos.dll
+C:\Users\Lautaro\source\repos\ProyectoFinal\ProyectoFinalVehiculos\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.exe
+C:\Users\Lautaro\source\repos\ProyectoFinal\ProyectoFinalVehiculos\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.deps.json
+C:\Users\Lautaro\source\repos\ProyectoFinal\ProyectoFinalVehiculos\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.runtimeconfig.json
+C:\Users\Lautaro\source\repos\ProyectoFinal\ProyectoFinalVehiculos\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.dll
+C:\Users\Lautaro\source\repos\ProyectoFinal\ProyectoFinalVehiculos\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.pdb
+C:\Users\Lautaro\source\repos\ProyectoFinal\ProyectoFinalVehiculos\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lautaro\source\repos\ProyectoFinal\ProyectoFinalVehiculos\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.AssemblyInfoInputs.cache
+C:\Users\Lautaro\source\repos\ProyectoFinal\ProyectoFinalVehiculos\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.AssemblyInfo.cs
+C:\Users\Lautaro\source\repos\ProyectoFinal\ProyectoFinalVehiculos\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.csproj.CoreCompileInputs.cache
+C:\Users\Lautaro\source\repos\ProyectoFinal\ProyectoFinalVehiculos\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.dll
+C:\Users\Lautaro\source\repos\ProyectoFinal\ProyectoFinalVehiculos\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\refint\ProyectoFinalVehiculos.dll
+C:\Users\Lautaro\source\repos\ProyectoFinal\ProyectoFinalVehiculos\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.pdb
+C:\Users\Lautaro\source\repos\ProyectoFinal\ProyectoFinalVehiculos\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.genruntimeconfig.cache
+C:\Users\Lautaro\source\repos\ProyectoFinal\ProyectoFinalVehiculos\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ref\ProyectoFinalVehiculos.dll
+C:\Users\lbracescodemassi\Documents\c#\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.exe
+C:\Users\lbracescodemassi\Documents\c#\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.deps.json
+C:\Users\lbracescodemassi\Documents\c#\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.runtimeconfig.json
+C:\Users\lbracescodemassi\Documents\c#\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.dll
+C:\Users\lbracescodemassi\Documents\c#\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.pdb
+C:\Users\lbracescodemassi\Documents\c#\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lbracescodemassi\Documents\c#\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.AssemblyInfoInputs.cache
+C:\Users\lbracescodemassi\Documents\c#\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.AssemblyInfo.cs
+C:\Users\lbracescodemassi\Documents\c#\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.csproj.CoreCompileInputs.cache
+C:\Users\lbracescodemassi\Documents\c#\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.dll
+C:\Users\lbracescodemassi\Documents\c#\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\refint\ProyectoFinalVehiculos.dll
+C:\Users\lbracescodemassi\Documents\c#\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.pdb
+C:\Users\lbracescodemassi\Documents\c#\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.genruntimeconfig.cache
+C:\Users\lbracescodemassi\Documents\c#\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ref\ProyectoFinalVehiculos.dll
+C:\Users\limaj\Documents\Proyectos C#\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.exe
+C:\Users\limaj\Documents\Proyectos C#\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.deps.json
+C:\Users\limaj\Documents\Proyectos C#\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.runtimeconfig.json
+C:\Users\limaj\Documents\Proyectos C#\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.dll
+C:\Users\limaj\Documents\Proyectos C#\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.pdb
+C:\Users\limaj\Documents\Proyectos C#\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\limaj\Documents\Proyectos C#\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.AssemblyInfoInputs.cache
+C:\Users\limaj\Documents\Proyectos C#\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.AssemblyInfo.cs
+C:\Users\limaj\Documents\Proyectos C#\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.csproj.CoreCompileInputs.cache
+C:\Users\limaj\Documents\Proyectos C#\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.dll
+C:\Users\limaj\Documents\Proyectos C#\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\refint\ProyectoFinalVehiculos.dll
+C:\Users\limaj\Documents\Proyectos C#\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.pdb
+C:\Users\limaj\Documents\Proyectos C#\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.genruntimeconfig.cache
+C:\Users\limaj\Documents\Proyectos C#\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ref\ProyectoFinalVehiculos.dll
+C:\Users\Lautaro\Documents\PROGRAMACION 2024\C#2024\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.exe
+C:\Users\Lautaro\Documents\PROGRAMACION 2024\C#2024\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.deps.json
+C:\Users\Lautaro\Documents\PROGRAMACION 2024\C#2024\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.runtimeconfig.json
+C:\Users\Lautaro\Documents\PROGRAMACION 2024\C#2024\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.dll
+C:\Users\Lautaro\Documents\PROGRAMACION 2024\C#2024\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.pdb
+C:\Users\Lautaro\Documents\PROGRAMACION 2024\C#2024\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lautaro\Documents\PROGRAMACION 2024\C#2024\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.AssemblyInfoInputs.cache
+C:\Users\Lautaro\Documents\PROGRAMACION 2024\C#2024\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.AssemblyInfo.cs
+C:\Users\Lautaro\Documents\PROGRAMACION 2024\C#2024\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.csproj.CoreCompileInputs.cache
+C:\Users\Lautaro\Documents\PROGRAMACION 2024\C#2024\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.dll
+C:\Users\Lautaro\Documents\PROGRAMACION 2024\C#2024\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\refint\ProyectoFinalVehiculos.dll
+C:\Users\Lautaro\Documents\PROGRAMACION 2024\C#2024\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.pdb
+C:\Users\Lautaro\Documents\PROGRAMACION 2024\C#2024\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.genruntimeconfig.cache
+C:\Users\Lautaro\Documents\PROGRAMACION 2024\C#2024\proyecto final\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ref\ProyectoFinalVehiculos.dll
+C:\Users\Lautaro\Documents\PROGRAMACION 2024\C#2024\proyecto final\PROYECTO\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.exe
+C:\Users\Lautaro\Documents\PROGRAMACION 2024\C#2024\proyecto final\PROYECTO\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.deps.json
+C:\Users\Lautaro\Documents\PROGRAMACION 2024\C#2024\proyecto final\PROYECTO\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.runtimeconfig.json
+C:\Users\Lautaro\Documents\PROGRAMACION 2024\C#2024\proyecto final\PROYECTO\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.dll
+C:\Users\Lautaro\Documents\PROGRAMACION 2024\C#2024\proyecto final\PROYECTO\ProyectoFinalVehiculos\ProyectoFinalVehiculos\bin\Debug\net6.0\ProyectoFinalVehiculos.pdb
+C:\Users\Lautaro\Documents\PROGRAMACION 2024\C#2024\proyecto final\PROYECTO\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lautaro\Documents\PROGRAMACION 2024\C#2024\proyecto final\PROYECTO\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.AssemblyInfoInputs.cache
+C:\Users\Lautaro\Documents\PROGRAMACION 2024\C#2024\proyecto final\PROYECTO\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.AssemblyInfo.cs
+C:\Users\Lautaro\Documents\PROGRAMACION 2024\C#2024\proyecto final\PROYECTO\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.csproj.CoreCompileInputs.cache
+C:\Users\Lautaro\Documents\PROGRAMACION 2024\C#2024\proyecto final\PROYECTO\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.dll
+C:\Users\Lautaro\Documents\PROGRAMACION 2024\C#2024\proyecto final\PROYECTO\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\refint\ProyectoFinalVehiculos.dll
+C:\Users\Lautaro\Documents\PROGRAMACION 2024\C#2024\proyecto final\PROYECTO\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.pdb
+C:\Users\Lautaro\Documents\PROGRAMACION 2024\C#2024\proyecto final\PROYECTO\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ProyectoFinalVehiculos.genruntimeconfig.cache
+C:\Users\Lautaro\Documents\PROGRAMACION 2024\C#2024\proyecto final\PROYECTO\ProyectoFinalVehiculos\ProyectoFinalVehiculos\obj\Debug\net6.0\ref\ProyectoFinalVehiculos.dll

@@ -1,0 +1,2 @@
+1;LSD420;29999;2010;forD;GranTruck;Camion;Diesel;200000;Gran empuje;Negro;False;no;True;299,29;100000
+2;aakk222;999999;2020;forD;1;Camion;Diesel;2000000;muy buen camion para levantar trabas;azul;True;si;True;200;999999

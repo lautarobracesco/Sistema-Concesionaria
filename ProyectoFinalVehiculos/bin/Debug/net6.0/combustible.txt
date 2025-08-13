@@ -1,0 +1,4 @@
+1;Nasta
+2;Diesel
+3;GNC
+4;Electrico
